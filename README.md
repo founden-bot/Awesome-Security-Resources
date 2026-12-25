@@ -246,6 +246,7 @@ AI is now part of almost every product, and it brings new attack surfaces: promp
 
 - [Awesome One-liner Bug Bounty](https://github.com/dwisiswant0/awesome-oneliner-bugbounty) - Collection of useful one-line commands for bug bounty hunting.
 - [Bugcrowd](https://www.bugcrowd.com/) - Bug bounty and vulnerability disclosure platform.
+- [CyberJobs.cc for Bug Bounty Hunters](https://cyberjobs.cc/bug-bounty-hunters) - Live comparison of remote hourly offensive-security, CVE reproduction, CTF, and AI red-teaming programs (pay ranges, screen formats, and open roles).
 - [HackerOne](https://www.hackerone.com/) - Bug bounty and vulnerability disclosure platform.
 - [HackerOne Hacktivity](https://hackerone.com/hacktivity) - Feed of publicly disclosed bug bounty reports, great for learning.
 - [Intigriti](https://www.intigriti.com/) - European bug bounty and vulnerability disclosure platform.
